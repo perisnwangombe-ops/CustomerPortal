@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elevate Fitness Center</title>
+    <meta name="description" content="Elevate Fitness Center - Transform Your Body. Transform Your Life." />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        /* ===== GLOBAL STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 2rem 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: #e63946;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #c92d3a;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 6rem 1rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ===== SERVICES ===== */
+        .services {
+            background: #f4f4f4;
+        }
+
+        .service-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* ===== TEAM ===== */
+        .team-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .team-member {
+            text-align: center;
+        }
+
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+        }
+
+        /* ===== CONTACT ===== */
+        form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #e63946;
+        }
+
+        .error {
+            color: red;
+            font-size: 0.9rem;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+        }
+
+        footer a {
+            color: #e63946;
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (min-width: 768px) {
+            .service-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<a href="index.html">home</a>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="var(--font-sans);">Transform Your Body. Transform Your Life.</h1>
+            <p class="italic font-weight: 800">Elevate Fitness Center helps professionals, athletes, and beginners achieve sustainable fitness results through expert coaching and premium facilities.</p>
+            <a href="#contact" class="btn">Join Today</a>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Personal Training</h3>
+                    <p>Customized one-on-one training programs designed to maximize results and accelerate progress safely.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Group Classes</h3>
+                    <p>High-energy sessions including HIIT, strength training, yoga, and functional fitness led by certified instructors.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Nutrition Coaching</h3>
+                    <p>Evidence-based meal planning and dietary guidance tailored to your fitness goals and lifestyle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / TEAM SECTION -->
+    <section class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Founded in 2024, Elevate Fitness Center is committed to delivering a results-driven fitness experience. Our mission is to create a supportive environment where members build strength, confidence, and long-term wellness.</p>
+
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Head Trainer">
+                    <h3>James Carter</h3>
+                    <p>Head Trainer</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Nutrition Coach">
+                    <h3>Sarah Kim</h3>
+                    <p>Nutrition Coach</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Fitness Coach">
+                    <h3>Daniel Brooks</h3>
+                    <p>Fitness Coach</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Full Name" required />
+                    <div class="error" id="nameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email Address" required />
+                    <div class="error" id="emailError"></div>
+                </div>
+
+                <div class="form-group">
+                    <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+                    <div class="error" id="messageError"></div>
+                </div>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Elevate Fitness Center. All Rights Reserved.</p>
+        <p>
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">LinkedIn</a>
+        </p>
+    </footer>
+
+    <!-- FORM VALIDATION SCRIPT -->
+    <script>
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let isValid = true;
+
+            const name = document.getElementById("name");
+            const email = document.getElementById("email");
+            const message = document.getElementById("message");
+
+            document.getElementById("nameError").textContent = "";
+            document.getElementById("emailError").textContent = "";
+            document.getElementById("messageError").textContent = "";
+
+            if (name.value.trim() === "") {
+                document.getElementById("nameError").textContent = "Name is required.";
+                isValid = false;
+            }
+
+            const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if (!email.value.match(emailPattern)) {
+                document.getElementById("emailError").textContent = "Enter a valid email address.";
+                isValid = false;
+            }
+
+            if (message.value.trim().length < 10) {
+                document.getElementById("messageError").textContent = "Message must be at least 10 characters.";
+                isValid = false;
+            }
+
+            if (isValid) {
+                alert("Thank you for contacting Elevate Fitness Center!");
+                form.reset();
+            }
+        });
+    </script>
+
+</body>
+</html>
